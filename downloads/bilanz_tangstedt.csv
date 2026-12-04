@@ -43,7 +43,7 @@
 2016;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;20979,06
 2016;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;311521,17
 2016;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;317385,97
-2016;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;169259,08
+2016;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;169259,08
 2016;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2016;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2016;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;1776699,88
@@ -133,7 +133,7 @@
 2017;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;13360,78
 2017;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;-269450,15
 2017;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;366158,66
-2017;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;345038,89
+2017;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;345038,89
 2017;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2017;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2017;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;999789,47
@@ -223,7 +223,7 @@
 2018;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;20572,34
 2018;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;-252214,10
 2018;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;365462,46
-2018;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;336621,24
+2018;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;336621,24
 2018;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2018;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2018;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;1344023,20
@@ -313,7 +313,7 @@
 2019;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;33565,67
 2019;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;19990,74
 2019;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;325675,05
-2019;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;421329,48
+2019;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;421329,48
 2019;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2019;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2019;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;1142313,84
@@ -403,7 +403,7 @@
 2020;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;50840,07
 2020;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;32486,66
 2020;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;8192,39
-2020;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;620273,24
+2020;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;620273,24
 2020;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2020;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2020;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;1929792,01
@@ -493,7 +493,7 @@
 2021;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;39969,72
 2021;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;-16130,34
 2021;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;3418,67
-2021;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;581140,73
+2021;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;581140,73
 2021;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2021;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2021;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;3949853,96
@@ -583,7 +583,7 @@
 2022;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;34378,08
 2022;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;-12965,10
 2022;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;81388,88
-2022;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;282202,69
+2022;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;282202,69
 2022;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2022;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2022;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;3070553,43
@@ -673,7 +673,7 @@
 2023;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;39924,83
 2023;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;72264,09
 2023;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;58697,77
-2023;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;118604,75
+2023;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;118604,75
 2023;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2023;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2023;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;2473120,20
@@ -763,7 +763,7 @@
 2024;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;30637,76
 2024;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;2288262,44
 2024;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;44561,80
-2024;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;95122,42
+2024;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;95122,42
 2024;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2024;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2024;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;0,00
@@ -853,7 +853,7 @@
 2025;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;68719,34
 2025;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;166504,34
 2025;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;51407,74
-2025;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;-50173,28
+2025;Aktiva;A_2.2.4;Sonstige privatrechtliche Forderungen;A_2.2;3;nein;-50173,28
 2025;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
 2025;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
 2025;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;0,00

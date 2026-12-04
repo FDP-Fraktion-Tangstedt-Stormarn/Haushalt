@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "erzeugt": "2026-12-04T23:26:43+01:00",
+  "erzeugt": "2026-12-05T00:04:37+01:00",
   "jahre": [
     2016,
     2017,
@@ -58,7 +58,7 @@
     {"id":"A_2.2.1","name":"Öffentlich-rechtliche Forderungen aus Dienstleistungen","seite":"A","ober":"A_2.2","ebene":3,"werte":[2097906,1336078,2057234,3356567,5084007,3996972,3437808,3992483,3063776,6871934]},
     {"id":"A_2.2.2","name":"Sonstige öffentlich-rechtliche Forderungen","seite":"A","ober":"A_2.2","ebene":3,"werte":[31152117,-26945015,-25221410,1999074,3248666,-1613034,-1296510,7226409,228826244,16650434]},
     {"id":"A_2.2.3","name":"Privatrechtiche Forderungen aus Dienstleistungen","seite":"A","ober":"A_2.2","ebene":3,"werte":[31738597,36615866,36546246,32567505,819239,341867,8138888,5869777,4456180,5140774]},
-    {"id":"A_2.2.4","name":"Sonstige privatrechtiche Forderungen","seite":"A","ober":"A_2.2","ebene":3,"werte":[16925908,34503889,33662124,42132948,62027324,58114073,28220269,11860475,9512242,-5017328]},
+    {"id":"A_2.2.4","name":"Sonstige privatrechtliche Forderungen","seite":"A","ober":"A_2.2","ebene":3,"werte":[16925908,34503889,33662124,42132948,62027324,58114073,28220269,11860475,9512242,-5017328]},
     {"id":"A_2.2.5","name":"Sonstige Vermögensgegenstände","seite":"A","ober":"A_2.2","ebene":3,"werte":[0,0,0,0,0,0,0,0,0,0]},
     {"id":"A_2.3","name":"Wertpapiere des Umlaufvermögens","seite":"A","ober":"A_2","ebene":2,"werte":[0,0,0,0,0,0,0,0,0,0]},
     {"id":"A_2.4","name":"Liquide Mittel","seite":"A","ober":"A_2","ebene":2,"werte":[177669988,99978947,134402320,114231384,192979201,394985396,307055343,247312020,0,0]},
