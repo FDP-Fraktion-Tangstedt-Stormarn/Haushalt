@@ -1,0 +1,901 @@
+﻿Jahr;Seite;Position;Bezeichnung;Übergeordnete Position;Ebene;Summenposition;Betrag
+2016;Aktiva;Root_A;Bilanzsumme;;0;ja;29009379,21
+2016;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;26260530,64
+2016;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;12776,37
+2016;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;26088478,64
+2016;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3100398,34
+2016;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1338292,26
+2016;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2016;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2016;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;251732,93
+2016;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;12670209,76
+2016;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;5129305,14
+2016;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;1938560,27
+2016;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1997356,33
+2016;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;3604988,02
+2016;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;8959752,17
+2016;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2612933,80
+2016;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;2,00
+2016;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2016;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2016;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;6245234,26
+2016;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;101582,11
+2016;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2016;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2016;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;1063987,83
+2016;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;225196,65
+2016;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;68924,89
+2016;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;159275,63
+2016;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2016;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2016;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2016;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;159275,63
+2016;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2016;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;159275,63
+2016;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2016;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;2595845,16
+2016;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2016;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2016;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2016;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2016;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2016;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;819145,28
+2016;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;20979,06
+2016;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;311521,17
+2016;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;317385,97
+2016;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;169259,08
+2016;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2016;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2016;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;1776699,88
+2016;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;153003,41
+2016;Passiva;Root_P;Bilanzsumme;;0;ja;29009379,21
+2016;Passiva;P_1;Eigenkapital;Root_P;1;ja;18056340,13
+2016;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;14473548,89
+2016;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2016;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;3831029,69
+2016;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2016;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;-303457,98
+2016;Passiva;P_2;Sonderposten;Root_P;1;ja;5585141,46
+2016;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;325190,75
+2016;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;2134427,27
+2016;Passiva;P_2.3;für Beiträge;P_2;2;ja;3115287,60
+2016;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;3094757,36
+2016;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;20530,24
+2016;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2016;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2016;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2016;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;10235,84
+2016;Passiva;P_3;Rückstellungen;Root_P;1;ja;268290,45
+2016;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;268290,45
+2016;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;0,00
+2016;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2016;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2016;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2016;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2016;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2016;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;0,00
+2016;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2016;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2016;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2016;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;5094213,79
+2016;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2016;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;3782570,27
+2016;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2016;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;2564155,00
+2016;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;1218415,27
+2016;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2016;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2016;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;394368,53
+2016;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2016;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;917274,99
+2016;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;5393,38
+2017;Aktiva;Root_A;Bilanzsumme;;0;ja;28080684,58
+2017;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;26487043,08
+2017;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;12325,93
+2017;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;26317100,30
+2017;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3100056,27
+2017;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1338292,26
+2017;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2017;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2017;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;251390,86
+2017;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;12525853,96
+2017;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;5049147,96
+2017;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;1901909,87
+2017;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1996561,20
+2017;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;3578234,93
+2017;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;8676835,11
+2017;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2611740,59
+2017;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;2,00
+2017;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2017;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2017;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;5960709,18
+2017;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;104383,34
+2017;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2017;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2017;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;1037534,91
+2017;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;351357,73
+2017;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;625453,32
+2017;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;157616,85
+2017;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2017;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2017;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2017;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;157616,85
+2017;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2017;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;157616,85
+2017;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2017;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;1454897,65
+2017;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2017;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2017;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2017;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2017;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2017;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;455108,18
+2017;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;13360,78
+2017;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;-269450,15
+2017;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;366158,66
+2017;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;345038,89
+2017;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2017;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2017;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;999789,47
+2017;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;138743,85
+2017;Passiva;Root_P;Bilanzsumme;;0;ja;28080684,58
+2017;Passiva;P_1;Eigenkapital;Root_P;1;ja;17430048,56
+2017;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;14473548,89
+2017;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2017;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;3527571,71
+2017;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2017;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;-626291,57
+2017;Passiva;P_2;Sonderposten;Root_P;1;ja;6416354,95
+2017;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;314116,98
+2017;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;3128312,93
+2017;Passiva;P_2.3;für Beiträge;P_2;2;ja;2964645,24
+2017;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;2944795,16
+2017;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;19850,08
+2017;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2017;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2017;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2017;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;9279,80
+2017;Passiva;P_3;Rückstellungen;Root_P;1;ja;248567,90
+2017;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;248567,90
+2017;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;0,00
+2017;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2017;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2017;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2017;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2017;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2017;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;0,00
+2017;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2017;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2017;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2017;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;3981752,30
+2017;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2017;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;2945561,02
+2017;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2017;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;2361575,00
+2017;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;583986,02
+2017;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2017;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2017;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;248047,27
+2017;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2017;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;788144,01
+2017;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;3960,87
+2018;Aktiva;Root_A;Bilanzsumme;;0;ja;28593566,80
+2018;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;26651870,68
+2018;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;12086,03
+2018;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;26483421,52
+2018;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3251736,27
+2018;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1338292,26
+2018;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2018;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2018;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;403070,86
+2018;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;12326848,67
+2018;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;4961639,52
+2018;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;1865259,47
+2018;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1984511,67
+2018;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;3515438,01
+2018;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;8601738,41
+2018;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2620555,54
+2018;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;2,00
+2018;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2018;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2018;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;5882252,30
+2018;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;98928,57
+2018;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2018;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2018;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;1055091,37
+2018;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;418536,48
+2018;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;829461,32
+2018;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;156363,13
+2018;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2018;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2018;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2018;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;156363,13
+2018;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2018;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;156363,13
+2018;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2018;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;1814465,14
+2018;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2018;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2018;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2018;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2018;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2018;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;470441,94
+2018;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;20572,34
+2018;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;-252214,10
+2018;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;365462,46
+2018;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;336621,24
+2018;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2018;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2018;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;1344023,20
+2018;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;127230,98
+2018;Passiva;Root_P;Bilanzsumme;;0;ja;28593566,80
+2018;Passiva;P_1;Eigenkapital;Root_P;1;ja;17830306,62
+2018;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;14473548,89
+2018;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2018;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;2901280,14
+2018;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2018;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;400258,06
+2018;Passiva;P_2;Sonderposten;Root_P;1;ja;6303777,56
+2018;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;311098,64
+2018;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;3170313,25
+2018;Passiva;P_2.3;für Beiträge;P_2;2;ja;2814041,85
+2018;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;2794871,93
+2018;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;19169,92
+2018;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2018;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2018;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2018;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;8323,82
+2018;Passiva;P_3;Rückstellungen;Root_P;1;ja;245688,30
+2018;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;213642,00
+2018;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;32046,30
+2018;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2018;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2018;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2018;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2018;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2018;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;0,00
+2018;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2018;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2018;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2018;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;4213794,32
+2018;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2018;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;3182238,86
+2018;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2018;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;2158995,00
+2018;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;1023243,86
+2018;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2018;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2018;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;28452,13
+2018;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;9061,33
+2018;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;994042,00
+2018;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;0,00
+2019;Aktiva;Root_A;Bilanzsumme;;0;ja;29125771,90
+2019;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;27065265,67
+2019;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;16123,68
+2019;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;26894002,04
+2019;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3911551,81
+2019;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1338292,26
+2019;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2019;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2019;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;1062886,40
+2019;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;12947912,92
+2019;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;5660997,63
+2019;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;1905720,57
+2019;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1959555,69
+2019;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;3421639,03
+2019;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;8393095,44
+2019;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2620048,61
+2019;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;2,00
+2019;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2019;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2019;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;5683375,07
+2019;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;89669,76
+2019;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2019;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2019;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;998968,08
+2019;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;475232,34
+2019;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;167232,45
+2019;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;155139,95
+2019;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2019;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2019;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2019;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;155139,95
+2019;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2019;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;155139,95
+2019;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2019;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;1942874,78
+2019;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2019;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2019;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2019;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2019;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2019;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;800560,94
+2019;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;33565,67
+2019;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;19990,74
+2019;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;325675,05
+2019;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;421329,48
+2019;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2019;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2019;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;1142313,84
+2019;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;117631,45
+2019;Passiva;Root_P;Bilanzsumme;;0;ja;29125771,93
+2019;Passiva;P_1;Eigenkapital;Root_P;1;ja;18092080,69
+2019;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;14473548,89
+2019;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2019;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;3301538,20
+2019;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2019;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;261774,07
+2019;Passiva;P_2;Sonderposten;Root_P;1;ja;6345600,33
+2019;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;296791,40
+2019;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;3374002,61
+2019;Passiva;P_2.3;für Beiträge;P_2;2;ja;2667438,38
+2019;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;2648948,59
+2019;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;18489,79
+2019;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2019;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2019;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2019;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;7367,94
+2019;Passiva;P_3;Rückstellungen;Root_P;1;ja;233257,95
+2019;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;202833,00
+2019;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;30424,95
+2019;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2019;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2019;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2019;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2019;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2019;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;0,00
+2019;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2019;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2019;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2019;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;4454832,96
+2019;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2019;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;3412553,73
+2019;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2019;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;1956415,00
+2019;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;1456138,73
+2019;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2019;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2019;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;176577,19
+2019;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2019;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;865702,04
+2019;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;0,00
+2020;Aktiva;Root_A;Bilanzsumme;;0;ja;30817200,18
+2020;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;28063054,05
+2020;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;14772,35
+2020;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;27894139,86
+2020;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3911551,81
+2020;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1338292,26
+2020;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2020;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2020;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;1062886,40
+2020;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;12711106,34
+2020;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;5580500,52
+2020;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;1869351,79
+2020;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1936581,00
+2020;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;3324673,03
+2020;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;8202354,43
+2020;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2620048,61
+2020;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;2,00
+2020;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2020;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2020;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;5500806,66
+2020;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;81497,16
+2020;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2020;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2020;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;900268,21
+2020;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;481541,73
+2020;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;1687308,34
+2020;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;154141,84
+2020;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2020;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2020;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2020;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;154141,84
+2020;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2020;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;154141,84
+2020;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2020;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;2641584,37
+2020;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2020;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2020;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2020;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2020;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2020;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;711792,36
+2020;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;50840,07
+2020;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;32486,66
+2020;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;8192,39
+2020;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;620273,24
+2020;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2020;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2020;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;1929792,01
+2020;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;112561,76
+2020;Passiva;Root_P;Bilanzsumme;;0;ja;30817200,18
+2020;Passiva;P_1;Eigenkapital;Root_P;1;ja;18453624,15
+2020;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;14473548,89
+2020;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2020;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;3563312,27
+2020;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2020;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;361543,46
+2020;Passiva;P_2;Sonderposten;Root_P;1;ja;7715132,64
+2020;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;286029,81
+2020;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;4895840,66
+2020;Passiva;P_2.3;für Beiträge;P_2;2;ja;2526850,31
+2020;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;2509040,71
+2020;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;17809,60
+2020;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2020;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2020;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2020;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;6411,86
+2020;Passiva;P_3;Rückstellungen;Root_P;1;ja;235232,50
+2020;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;204550,00
+2020;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;30682,50
+2020;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2020;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2020;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2020;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2020;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2020;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;0,00
+2020;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2020;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2020;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2020;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;4413210,89
+2020;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2020;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;3126453,64
+2020;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2020;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;1753835,00
+2020;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;1372618,64
+2020;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2020;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2020;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;236705,07
+2020;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2020;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;1050052,18
+2020;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;0,00
+2021;Aktiva;Root_A;Bilanzsumme;;0;ja;33101802,90
+2021;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;28422021,33
+2021;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;15004,17
+2021;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;28254529,71
+2021;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3931152,93
+2021;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1357893,38
+2021;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2021;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2021;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;1062886,40
+2021;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;12660958,18
+2021;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;5530058,17
+2021;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;1934987,47
+2021;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1914595,50
+2021;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;3281317,04
+2021;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;9499626,05
+2021;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2622420,02
+2021;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;1548589,43
+2021;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2021;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2021;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;5228572,86
+2021;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;100043,74
+2021;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2021;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2021;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;937257,85
+2021;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;651664,06
+2021;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;573861,64
+2021;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;152487,45
+2021;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2021;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2021;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2021;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;152487,45
+2021;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2021;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;152487,45
+2021;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2021;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;4558252,74
+2021;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2021;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2021;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2021;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2021;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2021;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;608398,78
+2021;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;39969,72
+2021;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;-16130,34
+2021;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;3418,67
+2021;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;581140,73
+2021;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2021;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2021;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;3949853,96
+2021;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;121528,83
+2021;Passiva;Root_P;Bilanzsumme;;0;ja;33101802,90
+2021;Passiva;P_1;Eigenkapital;Root_P;1;ja;19816125,00
+2021;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;14473548,89
+2021;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2021;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;3924855,73
+2021;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2021;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;1362500,85
+2021;Passiva;P_2;Sonderposten;Root_P;1;ja;7931450,52
+2021;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;272613,70
+2021;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;5264125,18
+2021;Passiva;P_2.3;für Beiträge;P_2;2;ja;2389255,80
+2021;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;2372126,42
+2021;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;17129,38
+2021;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2021;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2021;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2021;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;5455,84
+2021;Passiva;P_3;Rückstellungen;Root_P;1;ja;931763,65
+2021;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;186751,00
+2021;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;28012,65
+2021;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2021;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2021;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2021;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2021;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2021;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;717000,00
+2021;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2021;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2021;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2021;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;4422463,73
+2021;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2021;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;3332634,67
+2021;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2021;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;1551255,00
+2021;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;1781379,67
+2021;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2021;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2021;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;215877,78
+2021;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2021;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;873951,28
+2021;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;0,00
+2022;Aktiva;Root_A;Bilanzsumme;;0;ja;33942561,41
+2022;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;30374186,25
+2022;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;13667,09
+2022;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;30208693,73
+2022;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3931152,93
+2022;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1357893,38
+2022;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2022;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2022;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;1062886,40
+2022;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;13178682,35
+2022;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;5429215,64
+2022;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;2664272,78
+2022;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1892610,00
+2022;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;3192583,93
+2022;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;9231376,39
+2022;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2623075,24
+2022;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;1532103,99
+2022;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2022;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2022;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;4955932,27
+2022;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;120264,89
+2022;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2022;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2022;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;943273,38
+2022;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;701442,44
+2022;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;2222757,24
+2022;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;151825,43
+2022;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2022;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2022;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2022;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;151825,43
+2022;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2022;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;151825,43
+2022;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2022;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;3455557,98
+2022;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2022;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2022;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2022;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2022;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2022;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;385004,55
+2022;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;34378,08
+2022;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;-12965,10
+2022;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;81388,88
+2022;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;282202,69
+2022;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2022;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2022;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;3070553,43
+2022;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;112817,18
+2022;Passiva;Root_P;Bilanzsumme;;0;ja;33942561,41
+2022;Passiva;P_1;Eigenkapital;Root_P;1;ja;20486400,45
+2022;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;14473548,89
+2022;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2022;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;5287356,58
+2022;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2022;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;670275,45
+2022;Passiva;P_2;Sonderposten;Root_P;1;ja;8191542,51
+2022;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;260586,87
+2022;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;5673855,14
+2022;Passiva;P_2.3;für Beiträge;P_2;2;ja;2252600,61
+2022;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;2236151,17
+2022;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;16449,44
+2022;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2022;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2022;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2022;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;4499,89
+2022;Passiva;P_3;Rückstellungen;Root_P;1;ja;577476,10
+2022;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;190414,00
+2022;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;28562,10
+2022;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2022;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2022;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2022;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2022;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2022;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;358500,00
+2022;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2022;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2022;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2022;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;4687142,35
+2022;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2022;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;3037290,77
+2022;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2022;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;1367425,00
+2022;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;1669865,77
+2022;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2022;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2022;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;270769,00
+2022;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2022;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;1379082,58
+2022;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;0,00
+2023;Aktiva;Root_A;Bilanzsumme;;0;ja;34902955,71
+2023;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;32035785,40
+2023;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;15345,72
+2023;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;31869341,03
+2023;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3931152,93
+2023;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1357893,38
+2023;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2023;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2023;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;1062886,40
+2023;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;13048007,26
+2023;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;5324598,44
+2023;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;2610028,97
+2023;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1870624,46
+2023;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;3242755,39
+2023;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;8921070,92
+2023;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2623056,10
+2023;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;1512524,43
+2023;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2023;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2023;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;4675830,72
+2023;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;109659,67
+2023;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2023;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2023;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;1259189,28
+2023;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;641038,76
+2023;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;4068872,88
+2023;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;151098,65
+2023;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2023;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2023;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2023;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;151098,65
+2023;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2023;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;151098,65
+2023;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2023;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;2762611,64
+2023;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2023;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2023;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2023;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2023;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2023;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;289491,44
+2023;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;39924,83
+2023;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;72264,09
+2023;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;58697,77
+2023;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;118604,75
+2023;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2023;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2023;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;2473120,20
+2023;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;104558,67
+2023;Passiva;Root_P;Bilanzsumme;;0;ja;34902955,71
+2023;Passiva;P_1;Eigenkapital;Root_P;1;ja;21053492,28
+2023;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;14473548,89
+2023;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2023;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;5957632,03
+2023;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2023;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;567091,83
+2023;Passiva;P_2;Sonderposten;Root_P;1;ja;7968208,13
+2023;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;248726,77
+2023;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;5598157,35
+2023;Passiva;P_2.3;für Beiträge;P_2;2;ja;2117780,04
+2023;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;2102010,52
+2023;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;15769,52
+2023;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2023;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2023;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2023;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;3543,97
+2023;Passiva;P_3;Rückstellungen;Root_P;1;ja;454712,00
+2023;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;178880,00
+2023;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;26832,00
+2023;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2023;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2023;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2023;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2023;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2023;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;249000,00
+2023;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2023;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2023;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2023;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;5426543,30
+2023;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2023;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;4147443,80
+2023;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2023;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;1202345,00
+2023;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;2945098,80
+2023;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2023;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2023;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;278821,11
+2023;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2023;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;1000278,39
+2023;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;0,00
+2024;Aktiva;Root_A;Bilanzsumme;;0;ja;33861344,18
+2024;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;31076687,19
+2024;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;13711,65
+2024;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;30912672,03
+2024;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3119657,38
+2024;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1357893,37
+2024;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2024;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2024;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;251390,86
+2024;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;17182483,08
+2024;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;6795750,05
+2024;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;2524221,17
+2024;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1848638,90
+2024;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;6013872,96
+2024;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;8751640,71
+2024;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2623056,10
+2024;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;1492944,87
+2024;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2024;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2024;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;4482210,38
+2024;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;153429,36
+2024;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2024;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2024;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;1160003,79
+2024;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;676227,78
+2024;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;22650,29
+2024;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;150303,51
+2024;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2024;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2024;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2024;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;150303,51
+2024;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2024;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;150303,51
+2024;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2024;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;2458584,42
+2024;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2024;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2024;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2024;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2024;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2024;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;2458584,42
+2024;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;30637,76
+2024;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;2288262,44
+2024;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;44561,80
+2024;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;95122,42
+2024;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2024;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2024;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;0,00
+2024;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;326072,57
+2024;Passiva;Root_P;Bilanzsumme;;0;ja;33861344,19
+2024;Passiva;P_1;Eigenkapital;Root_P;1;ja;20576897,34
+2024;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;13577024,56
+2024;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2024;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;6944653,25
+2024;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2024;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;0,00
+2024;Passiva;P_2;Sonderposten;Root_P;1;ja;8077503,51
+2024;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;237199,99
+2024;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;5852722,84
+2024;Passiva;P_2.3;für Beiträge;P_2;2;ja;1984794,00
+2024;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;1969704,40
+2024;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;15089,60
+2024;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2024;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2024;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2024;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;2786,68
+2024;Passiva;P_3;Rückstellungen;Root_P;1;ja;317723,00
+2024;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;168020,00
+2024;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;25203,00
+2024;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2024;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2024;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2024;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2024;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2024;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;124500,00
+2024;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;0,00
+2024;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;0,00
+2024;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2024;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;4889220,34
+2024;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2024;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;3820943,39
+2024;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2024;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;1037265,00
+2024;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;2783678,39
+2024;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;0,00
+2024;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2024;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;311147,24
+2024;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2024;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;757129,71
+2024;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;0,00
+2025;Aktiva;Root_A;Bilanzsumme;;0;ja;31014781,87
+2025;Aktiva;A_1;Anlagevermögen;Root_A;1;ja;30306451,83
+2025;Aktiva;A_1.1;Immaterielle Vermögensgegenstände;A_1;2;nein;12658,11
+2025;Aktiva;A_1.2;Sachanlagen;A_1;2;ja;30144539,93
+2025;Aktiva;A_1.2.1;unbebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;3119657,38
+2025;Aktiva;A_1.2.1.1;Grünflächen;A_1.2.1;4;nein;1357893,37
+2025;Aktiva;A_1.2.1.2;Ackerland;A_1.2.1;4;nein;905077,19
+2025;Aktiva;A_1.2.1.3;Wald, Forsten;A_1.2.1;4;nein;605295,96
+2025;Aktiva;A_1.2.1.4;Sonstige unbebaute Grundstücke;A_1.2.1;4;nein;251390,86
+2025;Aktiva;A_1.2.2;bebaute Grundstücke und grundstücksgleiche Rechte;A_1.2;3;ja;16901846,00
+2025;Aktiva;A_1.2.2.1;Kinder- und Jugendeinrichtungen;A_1.2.2;4;nein;6763176,10
+2025;Aktiva;A_1.2.2.2;Schulen;A_1.2.2;4;nein;2438413,37
+2025;Aktiva;A_1.2.2.3;Wohnbauten;A_1.2.2;4;nein;1826653,34
+2025;Aktiva;A_1.2.2.4;Sonstige Dienst-, Geschäfts- und Betriebsgebäude;A_1.2.2;4;nein;5873603,19
+2025;Aktiva;A_1.2.3;Infrastrukturvermögen;A_1.2;3;ja;8491211,16
+2025;Aktiva;A_1.2.3.1;Grund und Boden des Infrastrukturvermögens;A_1.2.3;4;nein;2623024,01
+2025;Aktiva;A_1.2.3.2;Brücken und Tunnel;A_1.2.3;4;nein;1473365,31
+2025;Aktiva;A_1.2.3.3;Gleisanlagen mit Streckenausrüstung und Sicherheitsanlagen;A_1.2.3;4;nein;0,00
+2025;Aktiva;A_1.2.3.4;Entwässerungs- und Abwasserbeseitigungsanlagen;A_1.2.3;4;nein;0,00
+2025;Aktiva;A_1.2.3.5;Straßennetze mit Wegen, Plätzen und Verkehrslenkungsanlagen;A_1.2.3;4;nein;4254762,76
+2025;Aktiva;A_1.2.3.6;Sonstige Bauten des Infrastrukturvermögens;A_1.2.3;4;nein;140059,08
+2025;Aktiva;A_1.2.4;Bauten auf fremdem Grund und Boden;A_1.2;3;nein;1,00
+2025;Aktiva;A_1.2.5;Kunstgegenstände, Kulturdenkmäler;A_1.2;3;nein;8,00
+2025;Aktiva;A_1.2.6;Maschinen und technische Anlagen, Fahrzeuge;A_1.2;3;nein;1003078,89
+2025;Aktiva;A_1.2.7;Betriebs- und Geschäftsausstattung;A_1.2;3;nein;560976,06
+2025;Aktiva;A_1.2.8;Geleistete Anzahlungen, Anlagen im Bau;A_1.2;3;nein;67761,44
+2025;Aktiva;A_1.3;Finanzanlagen;A_1;2;ja;149253,79
+2025;Aktiva;A_1.3.1;Anteile an verbundenen Unternehmen;A_1.3;3;nein;0,00
+2025;Aktiva;A_1.3.2;Beteiligungen;A_1.3;3;nein;0,00
+2025;Aktiva;A_1.3.3;Sondervermögen;A_1.3;3;nein;0,00
+2025;Aktiva;A_1.3.4;Ausleihungen;A_1.3;3;ja;149253,79
+2025;Aktiva;A_1.3.4.1;Ausleihungen an verbundene Unternehmen, Beteiligungen, Sondervermögen;A_1.3.4;4;nein;0,00
+2025;Aktiva;A_1.3.4.2;Sonstige Ausleihungen;A_1.3.4;4;nein;149253,79
+2025;Aktiva;A_1.3.5;Wertpapiere des Anlagevermögens;A_1.3;3;nein;0,00
+2025;Aktiva;A_2;Umlaufvermögen;Root_A;1;ja;236458,14
+2025;Aktiva;A_2.1;Vorräte;A_2;2;ja;0,00
+2025;Aktiva;A_2.1.1;Roh-, Hilfs-, Betriebsstoffe;A_2.1;3;nein;0,00
+2025;Aktiva;A_2.1.2;unfertige Erzeugnisse, unfertige Leistungen;A_2.1;3;nein;0,00
+2025;Aktiva;A_2.1.3;fertige Erzeugnisse und Waren;A_2.1;3;nein;0,00
+2025;Aktiva;A_2.1.4;Geleistete Anzahlungen und sonstige Vorräte;A_2.1;3;nein;0,00
+2025;Aktiva;A_2.2;Forderungen und sonstige Vermögensgegenstände;A_2;2;ja;236458,14
+2025;Aktiva;A_2.2.1;Öffentlich-rechtliche Forderungen aus Dienstleistungen;A_2.2;3;nein;68719,34
+2025;Aktiva;A_2.2.2;Sonstige öffentlich-rechtliche Forderungen;A_2.2;3;nein;166504,34
+2025;Aktiva;A_2.2.3;Privatrechtiche Forderungen aus Dienstleistungen;A_2.2;3;nein;51407,74
+2025;Aktiva;A_2.2.4;Sonstige privatrechtiche Forderungen;A_2.2;3;nein;-50173,28
+2025;Aktiva;A_2.2.5;Sonstige Vermögensgegenstände;A_2.2;3;nein;0,00
+2025;Aktiva;A_2.3;Wertpapiere des Umlaufvermögens;A_2;2;nein;0,00
+2025;Aktiva;A_2.4;Liquide Mittel;A_2;2;nein;0,00
+2025;Aktiva;A_3;Aktive Rechnungsabgrenzung;Root_A;1;nein;471871,90
+2025;Passiva;Root_P;Bilanzsumme;;0;ja;31014781,88
+2025;Passiva;P_1;Eigenkapital;Root_P;1;ja;16350274,01
+2025;Passiva;P_1.1;Allgemeine Rücklage;P_1;2;nein;13577024,56
+2025;Passiva;P_1.2;Sonderrücklage;P_1;2;nein;55219,53
+2025;Passiva;P_1.3;Ausgleichsrücklage;P_1;2;nein;6944653,25
+2025;Passiva;P_1.4;vorgetragener Jahresfehlbetrag;P_1;2;nein;0,00
+2025;Passiva;P_1.5;Jahresüberschuss / Jahresfehlbetrag;P_1;2;nein;-4226623,33
+2025;Passiva;P_2;Sonderposten;Root_P;1;ja;7843343,92
+2025;Passiva;P_2.1;für aufzulösende Zuschüsse;P_2;2;nein;228067,83
+2025;Passiva;P_2.2;für aufzulösende Zuweisungen;P_2;2;nein;5760458,18
+2025;Passiva;P_2.3;für Beiträge;P_2;2;ja;1852510,45
+2025;Passiva;P_2.3.1;aufzulösende Beiträge;P_2.3;3;nein;1838100,77
+2025;Passiva;P_2.3.2;nicht aufzulösende Beiträge;P_2.3;3;nein;14409,68
+2025;Passiva;P_2.4;für Gebührenausgleich;P_2;2;nein;0,00
+2025;Passiva;P_2.5;für Treuhandvermögen;P_2;2;nein;0,00
+2025;Passiva;P_2.6;für Dauergrabpflege;P_2;2;nein;0,00
+2025;Passiva;P_2.7;Sonstige Sonderposten;P_2;2;nein;2307,46
+2025;Passiva;P_3;Rückstellungen;Root_P;1;ja;791133,00
+2025;Passiva;P_3.1;Pensionsrückstellungen;P_3;2;nein;171433,00
+2025;Passiva;P_3.2;Beihilferückstellungen;P_3;2;nein;0,00
+2025;Passiva;P_3.3;Altersteilzeitrückstellungen;P_3;2;nein;0,00
+2025;Passiva;P_3.4;Rückstellungen für später entstehende Kosten;P_3;2;nein;0,00
+2025;Passiva;P_3.5;Altlastenrückstellungen;P_3;2;nein;0,00
+2025;Passiva;P_3.6;Steuerrückstellungen;P_3;2;nein;0,00
+2025;Passiva;P_3.7;Verfahrensrückstellungen;P_3;2;nein;0,00
+2025;Passiva;P_3.8;Finanzausgleichsrückstellungen;P_3;2;nein;0,00
+2025;Passiva;P_3.9;Instandhaltungsrückstellungen;P_3;2;ja;619700,00
+2025;Passiva;P_3.9.1;Rückstellungen für Verbindlichkeiten für im Haushaltsjahr empfangene Lieferungen und Leistungen, für die keine Rechnung vorliegt und der Rechnungsbetrag nicht bekannt ist;P_3.9;3;nein;619700,00
+2025;Passiva;P_3.9.2;Sonstige andere Rückstellungen;P_3.9;3;nein;0,00
+2025;Passiva;P_4;Verbindlichkeiten;Root_P;1;ja;6028170,95
+2025;Passiva;P_4.1;Anleihen;P_4;2;nein;0,00
+2025;Passiva;P_4.2;Verb. aus Krediten für Investitionen;P_4;2;ja;3838361,87
+2025;Passiva;P_4.2.1;von verbundenen Unternehmen, Beteiligungen, Sondervermögen;P_4.2;3;nein;0,00
+2025;Passiva;P_4.2.2;vom öffentlichen Bereich;P_4.2;3;nein;872185,00
+2025;Passiva;P_4.2.3;vom privaten Kreditmarkt;P_4.2;3;nein;2966176,87
+2025;Passiva;P_4.3;Verb. aus Kassenkrediten;P_4;2;nein;1968864,81
+2025;Passiva;P_4.4;Verb. aus Vermögen, die Kreditaufnahmen wirtschaftl. gleichkommen;P_4;2;nein;0,00
+2025;Passiva;P_4.5;Verb. aus Lieferungen und Leistungen;P_4;2;nein;54472,61
+2025;Passiva;P_4.6;Verb. aus Transferleistungen;P_4;2;nein;0,00
+2025;Passiva;P_4.7;Sonstige Verb.;P_4;2;nein;166471,66
+2025;Passiva;P_5;Passive Rechnungsabgrenzung;Root_P;1;nein;1860,00
