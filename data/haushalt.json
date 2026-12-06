@@ -1,7 +1,7 @@
 {
   "format": 1,
   "datenstand": "2026-11-15",
-  "erzeugt": "2026-12-05T00:04:37+01:00",
+  "erzeugt": "2026-12-07T00:19:46+01:00",
   "produktbereiche": [
     {"nr":"11","name":"Innere Verwaltung"},
     {"nr":"12","name":"Sicherheit und Ordnung"},
@@ -258,17 +258,17 @@
     {"name":"Verbindlichkeiten","gruppe":"Bilanz"}
   ],
   "fassungen": [
-    {"jahr":2023,"fassung":"Ist","bezeichnung":"Jahresabschluss 2023","art":"Ist","status":"endgültig","stand":"2024-06-30","standard":true},
-    {"jahr":2024,"fassung":"Plan","bezeichnung":"Haushaltsplan 2024","art":"Plan","status":"endgültig","stand":"2023-12-12","standard":false},
-    {"jahr":2024,"fassung":"Ist","bezeichnung":"Jahresabschluss 2024","art":"Ist","status":"endgültig","stand":"2025-06-30","standard":true},
-    {"jahr":2025,"fassung":"2. Nachtrag","bezeichnung":"2. Nachtragshaushalt 2025","art":"Nachtrag","status":"endgültig","stand":"2025-09-17","standard":false},
-    {"jahr":2025,"fassung":"Ist","bezeichnung":"Jahresabschluss 2025","art":"Ist","status":"endgültig","stand":"2026-10-31","standard":true},
-    {"jahr":2026,"fassung":"Plan","bezeichnung":"Haushaltsplan 2026","art":"Plan","status":"endgültig","stand":"2025-12-10","standard":false},
-    {"jahr":2026,"fassung":"2. Nachtrag","bezeichnung":"2. Nachtragshaushalt 2026","art":"Nachtrag","status":"endgültig","stand":"2026-10-28","standard":true},
-    {"jahr":2027,"fassung":"Vorschau","bezeichnung":"Mittelfristplanung 2027 (Haushalt 2026)","art":"Mittelfristplanung","status":"vorläufig","stand":"2025-12-10","standard":false},
-    {"jahr":2027,"fassung":"1. Entwurf","bezeichnung":"1. Entwurf Haushaltsplan 2027","art":"Plan","status":"vorläufig","stand":"2026-11-15","standard":true},
-    {"jahr":2028,"fassung":"Vorschau","bezeichnung":"Mittelfristplanung 2028 (Haushalt 2026)","art":"Mittelfristplanung","status":"vorläufig","stand":"2025-12-10","standard":true},
-    {"jahr":2029,"fassung":"Vorschau","bezeichnung":"Mittelfristplanung 2029 (Haushalt 2026)","art":"Mittelfristplanung","status":"vorläufig","stand":"2025-12-10","standard":true}
+    {"jahr":2023,"fassung":"Ist","bezeichnung":"Jahresabschluss 2023","art":"Ist","status":"endgültig","stand":"2024-06-30","standard":true,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=4343"},
+    {"jahr":2024,"fassung":"Plan","bezeichnung":"Haushaltsplan 2024","art":"Plan","status":"endgültig","stand":"2023-12-12","standard":false,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=4014"},
+    {"jahr":2024,"fassung":"Ist","bezeichnung":"Jahresabschluss 2024","art":"Ist","status":"endgültig","stand":"2025-06-30","standard":true,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=4897"},
+    {"jahr":2025,"fassung":"2. Nachtrag","bezeichnung":"2. Nachtragshaushalt 2025","art":"Nachtrag","status":"endgültig","stand":"2025-09-17","standard":false,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5052"},
+    {"jahr":2025,"fassung":"Ist","bezeichnung":"Jahresabschluss 2025","art":"Ist","status":"endgültig","stand":"2026-10-31","standard":true,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5587"},
+    {"jahr":2026,"fassung":"Plan","bezeichnung":"Haushaltsplan 2026","art":"Plan","status":"endgültig","stand":"2025-12-10","standard":false,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5241"},
+    {"jahr":2026,"fassung":"2. Nachtrag","bezeichnung":"2. Nachtragshaushalt 2026","art":"Nachtrag","status":"endgültig","stand":"2026-10-28","standard":true,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5828"},
+    {"jahr":2027,"fassung":"Vorschau","bezeichnung":"Mittelfristplanung 2027 (Haushalt 2026)","art":"Mittelfristplanung","status":"vorläufig","stand":"2025-12-10","standard":false,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5241"},
+    {"jahr":2027,"fassung":"1. Entwurf","bezeichnung":"1. Entwurf Haushaltsplan 2027","art":"Plan","status":"vorläufig","stand":"2026-11-15","standard":true,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5927"},
+    {"jahr":2028,"fassung":"Vorschau","bezeichnung":"Mittelfristplanung 2028 (Haushalt 2026)","art":"Mittelfristplanung","status":"vorläufig","stand":"2025-12-10","standard":true,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5241"},
+    {"jahr":2029,"fassung":"Vorschau","bezeichnung":"Mittelfristplanung 2029 (Haushalt 2026)","art":"Mittelfristplanung","status":"vorläufig","stand":"2025-12-10","standard":true,"vorlage":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5241"}
   ],
   "hinweise": [
     {"art":"vorzeichen","text":"Vorzeichen untypisch: Ertrag mit negativem Betrag -2284,00 (2023 Ist, PNr 11102, Konto 4487001).","fassung":0,"pnr":11102,"konto":4487001},

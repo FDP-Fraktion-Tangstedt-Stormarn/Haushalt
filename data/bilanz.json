@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "erzeugt": "2026-12-05T00:04:37+01:00",
+  "erzeugt": "2026-12-07T00:19:46+01:00",
   "jahre": [
     2016,
     2017,
@@ -120,5 +120,6 @@
   ],
   "besonderheiten": [
     {"jahr":2024,"text":"Der Fehlbetrag des Jahres wurde mit den Rücklagen verrechnet; das Jahresergebnis in der Bilanz steht daher auf 0 €. Seit 2024 führt das Amt eine gemeinsame Kasse für seine sieben Gemeinden; Tangstedts Anteil daran steht nicht mehr unter den liquiden Mitteln (A_2.4), sondern unter den sonstigen öffentlich-rechtlichen Forderungen (A_2.2.2)."}
-  ]
+  ],
+  "vorlagen": {"2023":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=4343","2024":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=4897","2025":"https://www.itzstedt.sitzung-online.de/bi/vo020.asp?VOLFDNR=5587"}
 }
